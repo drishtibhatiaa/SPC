@@ -48,9 +48,6 @@ int main() {
 
           total, average, highest, lowest);
 
- 
-
-   // 2D Array: Matrix Addition
 
    int rows, cols;
 
